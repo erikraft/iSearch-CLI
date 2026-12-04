@@ -1,13 +1,10 @@
-/* iSearch CLI website anti-self-XSS notice. */
-(() => {
-  const helpUrl = new URL("selfxss.html", window.location.href).href;
-  console.warn("%cPARE! / STOP!", "background:#b42318;color:#fff;font-weight:800;padding:4px 8px;border-radius:3px;");
-  console.warn(
-    "O Console do navegador é uma ferramenta de desenvolvimento. Não cole códigos enviados por terceiros para desbloquear downloads, corrigir erros ou validar contas. ErikrafT nunca solicitará que você cole scripts ou comandos aqui.\n" +
-    "The browser console is a developer tool. Never paste code from someone else to unlock downloads, fix errors, or verify accounts. ErikrafT will never ask you to paste scripts or commands here.\n" +
-    "Saiba mais / Learn more: " + helpUrl
-  );
-})();
+console.log('%cEspere!', 'color: #ff5252; font-size: 2rem; font-weight: 700; font-family: monospace;');
+
+console.log('%cO Console do navegador é uma ferramenta de desenvolvimento. Não cole códigos enviados por terceiros para desbloquear funções, corrigir erros ou validar contas.', 'color: #757575; font-size: 0.875rem; line-height: 1.6; max-width: 60ch;');
+
+console.log('%cErikrafT nunca solicitará que você cole scripts ou comandos aqui.', 'color: #cccccc; font-size: 0.875rem; line-height: 1.6; max-width: 60ch;');
+
+console.log('%cSaiba mais / Learn more: https://tool.erikraft.com/selfxss.html', 'color: #4da3ff; font-size: 0.875rem; text-decoration: underline;');
 
 /* ============================================================
    ISEARCH CLI™ — OFFICIAL DOWNLOAD CENTER INTERACTIVE CORE
