@@ -1,23 +1,55 @@
 <!doctype html>
 <html lang="pt-BR">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, follow"><title>Segurança do Console | iSearch CLI</title>
-<style>
-:root{color-scheme:dark;font-family:Inter,system-ui,sans-serif;background:#080d16;color:#eef3fa}*{box-sizing:border-box}
-body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(ellipse at top,#1b3150,#080d16 68%)}
-main{width:min(760px,100%);padding:clamp(24px,5vw,48px);background:#101a2a;border:1px solid #2e4564;border-radius:22px}
-.eyebrow{color:#9dc5f3;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
-h1{font-size:clamp(2rem,6vw,3rem);line-height:1.1;margin:16px 0}h2{font-size:1.1rem;margin:28px 0 8px}
-p,li{color:#c7d2e1;line-height:1.7}.alert{padding:18px;border-left:4px solid #857d6c;background:#857d6c1a;border-radius:8px;color:#fff}
-a{color:#a9ceff}footer{margin-top:28px}
-</style></head>
-<body><main>
-<p class="eyebrow">Aviso de segurança · Security notice</p>
-<h1>Não cole códigos desconhecidos no Console.</h1>
-<p>O Console do navegador é uma ferramenta para desenvolvedores. Alguém pode tentar convencer você a executar comandos para liberar downloads, ativar recursos ou verificar sua conta.</p>
-<p class="alert"><strong>ErikrafT nunca solicitará que você cole scripts, comandos ou códigos no Console para desbloquear funções, liberar downloads ou validar sua conta.</strong></p>
-<h2>Como se proteger</h2>
-<ul><li>Não cole comandos recebidos de desconhecidos, mensagens, vídeos ou sites não verificados.</li><li>O iSearch CLI é um aplicativo de terminal; não há necessidade de executar instruções arbitrárias no Console do navegador para utilizá-lo.</li><li>Se já executou código suspeito, revise sessões e permissões das contas afetadas por seus sites oficiais.</li></ul>
-<h2>English</h2>
-<p>The browser console is a developer tool. Never paste unfamiliar code to unlock downloads, enable features, or verify an account. ErikrafT will never ask you to paste scripts or commands into the console. Review affected account sessions and permissions through official websites if you already ran suspicious code.</p>
-<footer><a href="index.html">Voltar ao iSearch CLI</a></footer>
-</main></body></html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#050508">
+  <title>Console Security | iSearch CLI</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .selfxss-shell{position:relative;z-index:2;width:min(920px,calc(100% - 2rem));margin:clamp(3rem,8vw,7rem) auto}
+    .selfxss-window{overflow:hidden;border:1px solid var(--border-glow);border-radius:var(--radius-lg);background:var(--bg-panel);box-shadow:var(--shadow);backdrop-filter:blur(24px)}
+    .selfxss-titlebar{display:flex;align-items:center;gap:8px;padding:14px 20px;border-bottom:1px solid var(--border);font:12px var(--mono);color:var(--muted)}
+    .selfxss-dot{width:9px;height:9px;border-radius:50%;background:var(--accent)}
+    .selfxss-content{padding:clamp(22px,5vw,48px)}
+    .selfxss-prompt{font:700 .75rem var(--mono);color:var(--accent-light);letter-spacing:.13em;text-transform:uppercase}
+    .selfxss-content h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.1;letter-spacing:-.055em;margin:1rem 0}
+    .selfxss-content h2{font-size:1.2rem;margin:2rem 0 .6rem}
+    .selfxss-content p,.selfxss-content li{color:var(--muted);line-height:1.8}
+    .selfxss-alert{padding:1.15rem 1.3rem;background:var(--accent-dim);border:1px solid var(--border-glow);border-left:4px solid var(--accent);border-radius:var(--radius);color:var(--text)!important}
+    .selfxss-content a{color:var(--accent-light);text-decoration:underline;text-underline-offset:4px}
+    .selfxss-footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-top:2rem;padding-top:1.4rem;border-top:1px solid var(--border);font: .78rem var(--mono)}
+  </style>
+</head>
+<body class="page-home">
+  <canvas id="three-bg" aria-hidden="true"></canvas>
+  <div class="glow-blob glow-blob-blue"></div><div class="glow-blob glow-blob-purple"></div><div class="glow-blob glow-blob-cyan"></div><div class="grid-overlay"></div>
+  <header class="site-header"><div class="container"><div class="nav-shell">
+    <a href="index.html" class="brand"><img src="images/favicon.png" alt="iSearch CLI"><span class="brand-text brand-gradient">iSearch CLI™</span></a>
+    <nav class="site-nav" aria-label="Main Navigation"><a href="index.html#downloads" class="nav-link">Downloads</a><a href="index.html#features" class="nav-link">Features</a><a href="index.html#about" class="nav-link">About</a></nav>
+  </div></div></header>
+  <main class="selfxss-shell">
+    <article class="selfxss-window">
+      <div class="selfxss-titlebar"><span class="selfxss-dot"></span><span>security-warning</span><span style="margin-left:auto">SELF-XSS / 01</span></div>
+      <div class="selfxss-content">
+        <div class="selfxss-prompt">Browser console safety protocol</div>
+        <h1>Do not execute commands you don't understand.</h1>
+        <p>iSearch CLI is a terminal application. The browser console on the download website is not required to install, configure, or use the CLI. Attackers may claim that pasting a command will unlock downloads, enable features, repair an error, or verify your account.</p>
+        <p class="selfxss-alert"><strong>ErikrafT will never ask you to paste scripts, commands, or code into the browser console to unlock iSearch CLI downloads, enable features, or validate your account.</strong></p>
+        <h2>Security checklist</h2>
+        <ul>
+          <li>Do not paste commands received through messages, videos, comments, or unverified websites.</li>
+          <li>Do not run code unless you wrote it or verified its exact behavior and source.</li>
+          <li>Never disclose passwords, authentication codes, cookies, or session tokens.</li>
+          <li>If you ran suspicious code, review active sessions and connected apps on the official services involved.</li>
+        </ul>
+        <h2>Português</h2>
+        <p>O iSearch CLI é um aplicativo de terminal. Você não precisa colar códigos no Console do navegador para baixar, instalar, configurar ou usar o programa. O ErikrafT nunca solicitará scripts ou comandos no Console para desbloquear downloads, ativar recursos ou validar sua conta.</p>
+        <div class="selfxss-footer"><a href="index.html">← Back to iSearch CLI</a><a href="https://github.com/erikraft/iSearch-CLI" target="_blank" rel="noopener noreferrer">GitHub repository</a></div>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
