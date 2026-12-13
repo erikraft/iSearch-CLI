@@ -236,6 +236,34 @@
         </div>
       </div>
     </section>
+  <section class="donation-options section crypto-donation-section">
+  <div class="container">
+    <div class="support-card crypto-donation-card">
+      <div class="support-card-header">
+        <div class="support-card-info">
+          <div class="support-card-icon"><i class="fa-brands fa-bitcoin"></i></div>
+          <div>
+            <h2><span class="lang-pt">Criptomoedas</span><span class="lang-en" style="display:none;">Cryptocurrency</span></h2>
+            <p style="margin:.2rem 0 0;color:var(--muted);font-size:.95rem;"><span class="lang-pt">Escolha entre 84 redes e criptomoedas disponíveis.</span><span class="lang-en" style="display:none;">Choose from 84 available cryptocurrency networks.</span></p>
+          </div>
+        </div>
+      </div>
+      <div class="crypto-payment-toolbar">
+        <div class="crypto-method-switcher" id="crypto-method-switcher">
+          <label class="crypto-control-label" data-crypto-label for="crypto-selector-trigger">Métodos de pagamento</label>
+          <button type="button" class="crypto-selector-trigger" id="crypto-selector-trigger" aria-haspopup="listbox" aria-expanded="false" aria-controls="crypto-selector-menu">
+            <span class="crypto-selected-content"><img id="crypto-selected-logo" src="https://www.erikraft.com/img/BTC.png" alt="" width="32" height="32"><span class="crypto-selected-text"><strong id="crypto-selected-name">Bitcoin</strong><small id="crypto-selected-address"></small></span></span>
+          </button>
+          <div class="crypto-selector-menu" id="crypto-selector-menu" hidden>
+            <label class="crypto-search-wrap"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><input type="search" id="crypto-network-search" placeholder="Buscar por rede, sigla (BTC), moeda ou endereço…" aria-label="Métodos de pagamento" autocomplete="off" spellcheck="false"></label>
+            <div class="crypto-network-options" id="crypto-network-options" role="listbox" aria-label="Métodos de pagamento"></div>
+          </div>
+        </div>
+      </div>
+      <div id="crypto-detail" class="crypto-detail" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
   </main>
 
   <footer class="site-footer">
@@ -269,10 +297,12 @@
   <!-- Standard Scripts -->
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
   <!-- QRCode Library -->
-  <script src="https://unpkg.com/qr-code-styling@1.5.0/lib/qr-code-styling.js"></script>
+  <script src="vendor/qr-code-styling.js" defer></script>
   <!-- Main Logic Scripts -->
   <script src="js/main.js" defer></script>
   <script src="js/pix.js" defer></script>
   <script src="js/donation.js" defer></script>
+  <script src="js/crypto-donation.js" defer></script>
+  <script src="js/click-sound.js" defer></script>
 </body>
 </html>
