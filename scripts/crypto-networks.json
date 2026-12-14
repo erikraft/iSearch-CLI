@@ -1,0 +1,729 @@
+{
+  "schemaVersion": 1,
+  "networks": [
+    {
+      "id": "bnb-smart-chain",
+      "name": "BNB Smart Chain",
+      "logo": "/img/BNB.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": true,
+      "addressGroup": "shared-evm",
+      "ticker": "BNB"
+    },
+    {
+      "id": "ethereum",
+      "name": "Ethereum",
+      "logo": "/img/ETH.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": true,
+      "addressGroup": "shared-evm",
+      "ticker": "ETH"
+    },
+    {
+      "id": "solana",
+      "name": "Solana",
+      "logo": "/img/SOL.png",
+      "address": "8mNAPSkR2U4DDnRp3vRkYRZvxCxgpHbxPuZTfeDVyvqG",
+      "popular": true,
+      "ticker": "SOL"
+    },
+    {
+      "id": "tron",
+      "name": "Tron",
+      "logo": "/img/TRX.png",
+      "address": "TDTkHHQ7F83vAbQQaUsJV78Nf26HKg7J89",
+      "popular": true,
+      "ticker": "TRX"
+    },
+    {
+      "id": "arbitrum",
+      "name": "Arbitrum",
+      "logo": "/img/ARB.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": true,
+      "addressGroup": "shared-evm",
+      "ticker": "ARB"
+    },
+    {
+      "id": "base",
+      "name": "Base",
+      "logo": "/img/Base.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": true,
+      "addressGroup": "shared-evm",
+      "ticker": "ETH"
+    },
+    {
+      "id": "bitcoin",
+      "name": "Bitcoin",
+      "logo": "/img/BTC.png",
+      "address": "bc1qn8pvw3fvl5dt0eq9fe4js6l3k3j2kekqwxdah2",
+      "qrPayload": "bitcoin:bc1qn8pvw3fvl5dt0eq9fe4js6l3k3j2kekqwxdah2",
+      "walletUri": "bitcoin:bc1qn8pvw3fvl5dt0eq9fe4js6l3k3j2kekqwxdah2",
+      "alternateAddresses": [
+        {
+          "label": "Bitcoin via Email / Proton Wallet",
+          "address": "bc1q0mtp0lcyfr7c29xa6ngf8nyv4j0dts4hwynq6d",
+          "qrPayload": "bitcoin:bc1q0mtp0lcyfr7c29xa6ngf8nyv4j0dts4hwynq6d",
+          "walletUri": "bitcoin:bc1q0mtp0lcyfr7c29xa6ngf8nyv4j0dts4hwynq6d"
+        }
+      ],
+      "popular": true,
+      "ticker": "BTC"
+    },
+    {
+      "id": "robinhood-chain",
+      "name": "Robinhood Chain",
+      "logo": "/img/Robinhood_Chain.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": true,
+      "addressGroup": "shared-evm",
+      "ticker": "ETH"
+    },
+    {
+      "id": "arc",
+      "name": "Arc",
+      "logo": "/img/Arc.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": true,
+      "addressGroup": "shared-evm",
+      "ticker": "USDC"
+    },
+    {
+      "id": "aeternity",
+      "name": "Aeternity",
+      "logo": "/img/Aeternity.png",
+      "address": "ak_BbECzuLE3Y3mGFxgnPYuSWriGrFSgqNw5Ut4xQxJc4UZ6WGoq",
+      "popular": false,
+      "ticker": "AE"
+    },
+    {
+      "id": "aion",
+      "name": "Aion",
+      "logo": "/img/Aion.png",
+      "address": "0xa0c8ba665db26d658537e4732f846b78b2c8892ba1f4e747f5f7bcdfdaa8aa30",
+      "popular": false,
+      "ticker": "AION"
+    },
+    {
+      "id": "akash",
+      "name": "Akash",
+      "logo": "/img/Akash.png",
+      "address": "akash1wptuc9p0y86du6djl8ga9gxedawtsuk0lw83nt",
+      "popular": false,
+      "ticker": "AKT"
+    },
+    {
+      "id": "algorand",
+      "name": "Algorand",
+      "logo": "/img/Algorand.png",
+      "address": "Q4POSB6UIKYAKBS75CSVOIN6GUVQ6SNSDGCXLOMRMBYXWHLS64PGBV2KZA",
+      "popular": false,
+      "ticker": "ALGO"
+    },
+    {
+      "id": "aptos",
+      "name": "Aptos",
+      "logo": "/img/Aptos.png",
+      "address": "0xb4dca0a19fca2605cc047029cdfc19435d439f8247f5a916d7e563beaef1b163",
+      "popular": false,
+      "ticker": "APT"
+    },
+    {
+      "id": "avalanche-c-chain",
+      "name": "Avalanche C-Chain",
+      "logo": "/img/Avalanche_C-Chain.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": false,
+      "addressGroup": "shared-evm",
+      "ticker": "AVAX"
+    },
+    {
+      "id": "axelar",
+      "name": "Axelar",
+      "logo": "/img/Axelar.png",
+      "address": "axelar1wptuc9p0y86du6djl8ga9gxedawtsuk0kmu7ps",
+      "popular": false,
+      "ticker": "AXL"
+    },
+    {
+      "id": "bitcoin-cash",
+      "name": "Bitcoin Cash",
+      "logo": "/img/BCH.png",
+      "address": "bitcoincash:qq0fgp2q8527lpewlfxdt47jjhj008fnec9xytu8px",
+      "popular": false,
+      "walletUri": "bitcoincash:qq0fgp2q8527lpewlfxdt47jjhj008fnec9xytu8px",
+      "ticker": "BCH"
+    },
+    {
+      "id": "blast",
+      "name": "Blast",
+      "logo": "/img/Blast.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": false,
+      "addressGroup": "shared-evm",
+      "ticker": "BLAST"
+    },
+    {
+      "id": "bnb-beacon-chain",
+      "name": "BNB Beacon Chain",
+      "logo": "/img/BNB_Beacon_Chain.png",
+      "address": "bnb1twl5w00g2slnvadn9h5y9zfxa5f4dkdqmpmk9l",
+      "popular": false,
+      "ticker": "BNB"
+    },
+    {
+      "id": "bnb-greenfield",
+      "name": "BNB Greenfield",
+      "logo": "/img/BNB_Greenfield.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": false,
+      "addressGroup": "shared-evm",
+      "ticker": "BNB"
+    },
+    {
+      "id": "callisto",
+      "name": "Callisto",
+      "logo": "/img/Callisto.png",
+      "address": "0x2Cd8b6F157474B3B3B229f1Bd82E8e77baF01E53",
+      "popular": false,
+      "ticker": "CLO"
+    },
+    {
+      "id": "cardano",
+      "name": "Cardano",
+      "logo": "/img/Cardano.png",
+      "address": "addr1q9mv84utxsh8etfs083x3rawqpxm9nlk73mgf9r9y7ldxj60qsllmkjvwfdp993tuf7ujnyhkj54m3y4fz88k9q76ynq8tw7yx",
+      "popular": false,
+      "ticker": "ADA"
+    },
+    {
+      "id": "celo",
+      "name": "Celo",
+      "logo": "/img/Celo.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": false,
+      "addressGroup": "shared-evm",
+      "ticker": "CELO"
+    },
+    {
+      "id": "cosmos-hub",
+      "name": "Cosmos Hub",
+      "logo": "/img/Cosmos%20Hub.png",
+      "address": "cosmos1wptuc9p0y86du6djl8ga9gxedawtsuk0j42k23",
+      "popular": false,
+      "ticker": "ATOM"
+    },
+    {
+      "id": "cronos-chain",
+      "name": "Cronos Chain",
+      "logo": "/img/Cronos%20Chain.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": false,
+      "addressGroup": "shared-evm",
+      "ticker": "CRO"
+    },
+    {
+      "id": "crypto-org",
+      "name": "Crypto.org",
+      "logo": "/img/Crypto.org.png",
+      "address": "cro16vxufpzhxvamvcvh4nx4kwyyaylj4f6uwqvk3u",
+      "popular": false,
+      "ticker": "CRO"
+    },
+    {
+      "id": "dash",
+      "name": "Dash",
+      "logo": "/img/Dash.png",
+      "address": "XgJ3xu9axa1hPPdN46NuzYw56r7oHpg7FQ",
+      "popular": false,
+      "ticker": "DASH"
+    },
+    {
+      "id": "digibyte",
+      "name": "DigiByte",
+      "logo": "/img/DigiByte.png",
+      "address": "dgb1qlg544nfkpwtx88qvdj5v37c20kuscsfvxxsy7u",
+      "popular": false,
+      "ticker": "DGB"
+    },
+    {
+      "id": "dogecoin",
+      "name": "Dogecoin",
+      "logo": "/img/Dogecoin.png",
+      "address": "DRHhZSQXguUdWWs2bTDmWyC1Dpno6JXdUJ",
+      "popular": false,
+      "ticker": "DOGE"
+    },
+    {
+      "id": "ethereum-classic",
+      "name": "Ethereum Classic",
+      "logo": "/img/Ethereum%20Classic.png",
+      "address": "0xebf6434E66C6213551dD4057A24d0cF6a76c5b63",
+      "popular": false,
+      "ticker": "ETC"
+    },
+    {
+      "id": "fantom",
+      "name": "Fantom",
+      "logo": "/img/Fantom.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": false,
+      "addressGroup": "shared-evm",
+      "ticker": "FTM"
+    },
+    {
+      "id": "filecoin",
+      "name": "Filecoin",
+      "logo": "/img/Filecoin.png",
+      "address": "f1qzzgd4nhl7rnc5kjuk6bzsceyzn42ynhr4gct2a",
+      "popular": false,
+      "ticker": "FIL"
+    },
+    {
+      "id": "gnosis-chain",
+      "name": "Gnosis Chain",
+      "logo": "/img/Gnosis_Chain.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": false,
+      "addressGroup": "shared-evm",
+      "ticker": "XDAI",
+      "aliases": [
+        "GNO"
+      ]
+    },
+    {
+      "id": "groestlcoin",
+      "name": "Groestlcoin",
+      "logo": "/img/Groestlcoin.png",
+      "address": "grs1qft5dcfdd6hjll32zyu2mhpu43h00dq5pes0ug6",
+      "popular": false,
+      "ticker": "GRS"
+    },
+    {
+      "id": "harmony",
+      "name": "Harmony",
+      "logo": "/img/Harmony.png",
+      "address": "one1es9v9aew04ekfp0vzuqyazrcqdruxprt7s58p3",
+      "popular": false,
+      "ticker": "ONE"
+    },
+    {
+      "id": "huobi-eco-chain",
+      "name": "Huobi ECO Chain",
+      "logo": "/img/Huobi_ECO_Chain.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": false,
+      "addressGroup": "shared-evm",
+      "ticker": "HT"
+    },
+    {
+      "id": "hyperevm",
+      "name": "HyperEVM",
+      "logo": "/img/HyperEVM.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": false,
+      "addressGroup": "shared-evm",
+      "ticker": "HYPE"
+    },
+    {
+      "id": "icon",
+      "name": "ICON",
+      "logo": "/img/ICON.png",
+      "address": "hx442476da7f8d95675f2a0380b348b799af0a1ce8",
+      "popular": false,
+      "ticker": "ICX"
+    },
+    {
+      "id": "internet-computer",
+      "name": "Internet Computer",
+      "logo": "/img/Internet_Computer.png",
+      "address": "71328f00058c01432c85b9daca216e9fe245d366c8b6dc6c17389a6c896bfa26",
+      "popular": false,
+      "ticker": "ICP"
+    },
+    {
+      "id": "juno",
+      "name": "Juno",
+      "logo": "/img/Juno.png",
+      "address": "juno1wptuc9p0y86du6djl8ga9gxedawtsuk0y8fddd",
+      "popular": false,
+      "ticker": "JUNO"
+    },
+    {
+      "id": "kaia",
+      "name": "Kaia",
+      "logo": "/img/Kaia.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": false,
+      "addressGroup": "shared-evm",
+      "ticker": "KAIA"
+    },
+    {
+      "id": "kava",
+      "name": "Kava",
+      "logo": "/img/Kava.png",
+      "address": "kava1gxckj3c9uvvtys240lecr4mwtjlh45dfxt5c32",
+      "popular": false,
+      "ticker": "KAVA"
+    },
+    {
+      "id": "kava-evm",
+      "name": "Kava EVM",
+      "logo": "/img/KavaEvm.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": false,
+      "addressGroup": "shared-evm",
+      "ticker": "KAVA"
+    },
+    {
+      "id": "kusama",
+      "name": "Kusama",
+      "logo": "/img/Kusama.png",
+      "address": "EBGzgya997FyJ6c5M9CD6ykAZXJQoUU3hSJBMuHz3WQJYRk",
+      "popular": false,
+      "ticker": "KSM"
+    },
+    {
+      "id": "linea",
+      "name": "Linea",
+      "logo": "/img/Linea.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": false,
+      "addressGroup": "shared-evm",
+      "ticker": "ETH"
+    },
+    {
+      "id": "litecoin",
+      "name": "Litecoin",
+      "logo": "/img/Litecoin.png",
+      "address": "ltc1q8tvntxhzs5rp94rem2tw7qp7ctynsu0vnen2v6",
+      "popular": false,
+      "ticker": "LTC"
+    },
+    {
+      "id": "mantle",
+      "name": "Mantle",
+      "logo": "/img/Mantle.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": false,
+      "addressGroup": "shared-evm",
+      "ticker": "MNT"
+    },
+    {
+      "id": "megaeth",
+      "name": "MegaETH",
+      "logo": "/img/MegaETH.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": false,
+      "addressGroup": "shared-evm",
+      "ticker": "ETH"
+    },
+    {
+      "id": "metis",
+      "name": "Metis",
+      "logo": "/img/Metis.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": false,
+      "addressGroup": "shared-evm",
+      "ticker": "METIS"
+    },
+    {
+      "id": "monad",
+      "name": "Monad",
+      "logo": "/img/Monad.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": false,
+      "addressGroup": "shared-evm",
+      "ticker": "MON"
+    },
+    {
+      "id": "native-injective",
+      "name": "Native Injective",
+      "logo": "/img/Native_Injective.png",
+      "address": "inj1rz6my67qhmr3m5jlrca6zc32scz8qmpyk3pz3a",
+      "popular": false,
+      "ticker": "INJ"
+    },
+    {
+      "id": "native-zetachain",
+      "name": "Native ZetaChain",
+      "logo": "/img/NativeZetaChain.png",
+      "address": "zeta1rz6my67qhmr3m5jlrca6zc32scz8qmpy2ucne4",
+      "popular": false,
+      "ticker": "ZETA"
+    },
+    {
+      "id": "near",
+      "name": "NEAR",
+      "logo": "/img/NEAR.png",
+      "address": "fc7e6c8df5b0642f8541434876de9673d179721cb710d037dccf0b95749476a4",
+      "popular": false,
+      "ticker": "NEAR"
+    },
+    {
+      "id": "neutron",
+      "name": "Neutron",
+      "logo": "/img/Neutron.png",
+      "address": "neutron1wptuc9p0y86du6djl8ga9gxedawtsuk0k2r5sk",
+      "popular": false,
+      "ticker": "NTRN"
+    },
+    {
+      "id": "ontology",
+      "name": "Ontology",
+      "logo": "/img/Ontology.png",
+      "address": "AQkznnuoZJfxhd1W49ZtCeJtuK2NLdWARe",
+      "popular": false,
+      "ticker": "ONT"
+    },
+    {
+      "id": "op-mainnet",
+      "name": "OP Mainnet",
+      "logo": "/img/OP_Mainnet.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": false,
+      "addressGroup": "shared-evm",
+      "ticker": "OP"
+    },
+    {
+      "id": "opbnb",
+      "name": "OpBNB",
+      "logo": "/img/OpBNB.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": false,
+      "addressGroup": "shared-evm",
+      "ticker": "BNB"
+    },
+    {
+      "id": "osmosis",
+      "name": "Osmosis",
+      "logo": "/img/Osmosis.png",
+      "address": "osmo1wptuc9p0y86du6djl8ga9gxedawtsuk06wexur",
+      "popular": false,
+      "ticker": "OSMO"
+    },
+    {
+      "id": "plasma-mainnet",
+      "name": "Plasma Mainnet",
+      "logo": "/img/Plasma_Mainnet.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": false,
+      "addressGroup": "shared-evm",
+      "ticker": "XPL"
+    },
+    {
+      "id": "polkadot",
+      "name": "Polkadot",
+      "logo": "/img/Polkadot.png",
+      "address": "1mVuBmuZhNnv6UB52U6TqLhbY2ucsWuuB7trQrjDjMb1tE4",
+      "popular": false,
+      "ticker": "DOT"
+    },
+    {
+      "id": "polygon",
+      "name": "Polygon",
+      "logo": "/img/Polygon.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": false,
+      "addressGroup": "shared-evm",
+      "ticker": "POL",
+      "aliases": [
+        "MATIC"
+      ]
+    },
+    {
+      "id": "qtum",
+      "name": "Qtum",
+      "logo": "/img/Qtum.png",
+      "address": "QSypFEpkbDiWRtHbmQQuK25VEH37Nmr6tf",
+      "popular": false,
+      "ticker": "QTUM"
+    },
+    {
+      "id": "ravencoin",
+      "name": "Ravencoin",
+      "logo": "/img/Ravencoin.png",
+      "address": "RJRuaCskK1ThnvvzQjVwn2vk712YZWcmdB",
+      "popular": false,
+      "ticker": "RVN"
+    },
+    {
+      "id": "ronin",
+      "name": "Ronin",
+      "logo": "/img/Ronin.png",
+      "address": "ronin:18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": false,
+      "walletUri": "ronin:18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "ticker": "RON"
+    },
+    {
+      "id": "scroll",
+      "name": "Scroll",
+      "logo": "/img/Scroll.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": false,
+      "addressGroup": "shared-evm",
+      "ticker": "SCR"
+    },
+    {
+      "id": "sei",
+      "name": "Sei",
+      "logo": "/img/Sei.png",
+      "address": "sei1wptuc9p0y86du6djl8ga9gxedawtsuk0lemqvs",
+      "popular": false,
+      "ticker": "SEI"
+    },
+    {
+      "id": "sonic",
+      "name": "Sonic",
+      "logo": "/img/Sonic.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": false,
+      "addressGroup": "shared-evm",
+      "ticker": "S"
+    },
+    {
+      "id": "stellar",
+      "name": "Stellar",
+      "logo": "/img/Stellar.png",
+      "address": "GAP4D4I5OCQCQVWC66JSQHCQZ3L6BERI77JA7PSY6MAJKDED74BHTOXG",
+      "popular": false,
+      "ticker": "XLM"
+    },
+    {
+      "id": "sui",
+      "name": "Sui",
+      "logo": "/img/Sui.png",
+      "address": "0x2cf4a2e1a0d84e73d5d648f480b615582fe0475f1cae44e514e8d0dcd450cf6a",
+      "popular": false,
+      "ticker": "SUI"
+    },
+    {
+      "id": "terra-classic",
+      "name": "Terra Classic",
+      "logo": "/img/Terra_Classic.png",
+      "address": "terra1h4x8ul9a7y4rssekddf7m7da5xfye2pycm7ldk",
+      "popular": false,
+      "ticker": "LUNC"
+    },
+    {
+      "id": "tezos",
+      "name": "Tezos",
+      "logo": "/img/Tezos.png",
+      "address": "tz1iyXS8FTZbz4HeY7czuq6e1SEG1eGoCdfw",
+      "popular": false,
+      "ticker": "XTZ"
+    },
+    {
+      "id": "theta",
+      "name": "Theta",
+      "logo": "/img/Theta.png",
+      "address": "0x5143a0F2270Ecd468377d1Edfa35aB9cA46aF562",
+      "popular": false,
+      "ticker": "THETA"
+    },
+    {
+      "id": "thorchain",
+      "name": "THORChain",
+      "logo": "/img/THORChain.png",
+      "address": "thor1e5eu6jk0gztw8xl6d0p3muykgz5j7se4l72cyp",
+      "popular": false,
+      "ticker": "RUNE"
+    },
+    {
+      "id": "thundercore",
+      "name": "ThunderCore",
+      "logo": "/img/ThunderCore.png",
+      "address": "0x02F173E08D608E053dFadd9237Fd26Be517eeB74",
+      "popular": false,
+      "ticker": "TT"
+    },
+    {
+      "id": "ton",
+      "name": "TON",
+      "logo": "/img/TON.png",
+      "address": "UQBnqeYJ0ZKclAm_ddSEvFEcLzb9VQsdmLe9R4kBmLg20O53",
+      "popular": false,
+      "ticker": "TON"
+    },
+    {
+      "id": "vechain",
+      "name": "VeChain",
+      "logo": "/img/VeChain.png",
+      "address": "0x198B7Eb9e03b389B7204612C496898263C6F2061",
+      "popular": false,
+      "ticker": "VET",
+      "aliases": [
+        "VTHO"
+      ]
+    },
+    {
+      "id": "viacoin",
+      "name": "Viacoin",
+      "logo": "/img/Viacoin.png",
+      "address": "via1qmnrrcv5n689vjmqam8cyrm7c3ky0xhj788saq5",
+      "popular": false,
+      "ticker": "VIA"
+    },
+    {
+      "id": "waves",
+      "name": "Waves",
+      "logo": "/img/Waves.png",
+      "address": "3PJ35tphQKDDDUWnTg37fRSv8qoNC6EidBE",
+      "popular": false,
+      "ticker": "WAVES"
+    },
+    {
+      "id": "xrp",
+      "name": "XRP",
+      "logo": "/img/XRP.png",
+      "address": "rM8r9j2NvJGABRAPQHQMZDMvaj4C3G6U8D",
+      "popular": false,
+      "ticker": "XRP"
+    },
+    {
+      "id": "zcash",
+      "name": "Zcash",
+      "logo": "/img/Zcash.png",
+      "address": "t1eqJTDj7kz6Uv1FUuv33GRwGRcH4u48bje",
+      "popular": false,
+      "ticker": "ZEC"
+    },
+    {
+      "id": "zeta-evm",
+      "name": "Zeta EVM",
+      "logo": "/img/Zeta_EVM.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": false,
+      "addressGroup": "shared-evm",
+      "ticker": "ZETA"
+    },
+    {
+      "id": "zilliqa",
+      "name": "Zilliqa",
+      "logo": "/img/Zilliqa.png",
+      "address": "zil1hlzhtqtyaa6ym4frdde3cusf0ldrcrd0546cfg",
+      "popular": false,
+      "ticker": "ZIL"
+    },
+    {
+      "id": "zklink-nova-mainnet",
+      "name": "zkLink Nova Mainnet",
+      "logo": "/img/zkLink_Nova_Mainnet.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": false,
+      "addressGroup": "shared-evm",
+      "ticker": "ZKL"
+    },
+    {
+      "id": "zksync-era",
+      "name": "zkSync Era",
+      "logo": "/img/zkSync%20Era.png",
+      "address": "0x18B5b26BC0bec71Dd25f1E3Ba1622a8604706c24",
+      "popular": false,
+      "addressGroup": "shared-evm",
+      "ticker": "ZK"
+    }
+  ]
+}
